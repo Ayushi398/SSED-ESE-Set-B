@@ -18,7 +18,7 @@
 | **Docker Hub Username** | `beelu32` |
 | **Forked GitHub Repository** | https://github.com/Ayushi398/SSED-ESE-Set-B |
 | **Upstream Instructor Repository** | https://github.com/atindeRR/SSED-ESE-Set-B |
-| **Pull Request URL** | *(Pending PR creation — updated immediately upon submission)* |
+| **Pull Request URL** | https://github.com/atindeRR/SSED-ESE-Set-B/pull/76 |
 | **Docker Hub Backend Image** | [`beelu32/food-ordering-backend:1.0`](https://hub.docker.com/r/beelu32/food-ordering-backend) (`:latest`) |
 | **Docker Hub Frontend Image** | [`beelu32/food-ordering-frontend:1.0`](https://hub.docker.com/r/beelu32/food-ordering-frontend) (`:latest`) |
 | **PDF Evidence Report** | [SSED_ESE_SetB_Ayushi_Mishra_202401100400069_Report.pdf](./SSED_ESE_SetB_Ayushi_Mishra_202401100400069_Report.pdf) |
@@ -236,4 +236,4 @@ Import [monitoring/grafana/food-ordering-application-performance.json](./monitor
 | 14 | Grafana Dashboard (`Food Ordering Application Performance`) | ![Grafana Dashboard](screenshots/14_grafana_dashboard_full.png) |
 | 15 | Grafana Alert Rule — `Normal` State | ![Alert Normal](screenshots/15_grafana_alert_normal.png) |
 | 16 | Grafana Alert Rule — `Firing` State (`> 1s` for `2m`) | ![Alert Firing](screenshots/16_grafana_alert_firing.png) |
-| 17 | Mandatory GitHub Pull Request Submission | *(Captured upon PR creation)* |
+| 17 | Mandatory GitHub Pull Request Submission | ![GitHub PR](screenshots/17_github_pr_submission.png) |
