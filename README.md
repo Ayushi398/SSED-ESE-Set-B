@@ -13,12 +13,12 @@
 | **University Registration No.** | `202401100400069` |
 | **University Roll No.** | `202401100400069` |
 | **Branch & Section** | CSE (AI & ML) — Section A (`CSEAIML SEC A`) |
-| **KIET Email** | `ayushi.2428cseaiml23@kiet.edu` |
-| **GitHub Username & Email** | `Ayushi398` (`ayushimishra.2228@gmail.com`) |
-| **Docker Hub Username** | `beelu32` |
-| **Forked GitHub Repository** | https://github.com/Ayushi398/SSED-ESE-Set-B |
-| **Upstream Instructor Repository** | https://github.com/atindeRR/SSED-ESE-Set-B |
-| **Pull Request URL** | https://github.com/atindeRR/SSED-ESE-Set-B/pull/76 |
+| **KIET Email** | [ayushi.2428cseaiml23@kiet.edu](mailto:ayushi.2428cseaiml23@kiet.edu) |
+| **GitHub Username & Email** | [`Ayushi398`](https://github.com/Ayushi398) ([ayushimishra.2228@gmail.com](mailto:ayushimishra.2228@gmail.com)) |
+| **Docker Hub Username** | [`beelu32`](https://hub.docker.com/u/beelu32) |
+| **Forked GitHub Repository** | [https://github.com/Ayushi398/SSED-ESE-Set-B](https://github.com/Ayushi398/SSED-ESE-Set-B) |
+| **Upstream Instructor Repository** | [https://github.com/atindeRR/SSED-ESE-Set-B](https://github.com/atindeRR/SSED-ESE-Set-B) |
+| **Pull Request URL** | [https://github.com/atindeRR/SSED-ESE-Set-B/pull/76](https://github.com/atindeRR/SSED-ESE-Set-B/pull/76) |
 | **Docker Hub Backend Image** | [`beelu32/food-ordering-backend:1.0`](https://hub.docker.com/r/beelu32/food-ordering-backend) (`:latest`) |
 | **Docker Hub Frontend Image** | [`beelu32/food-ordering-frontend:1.0`](https://hub.docker.com/r/beelu32/food-ordering-frontend) (`:latest`) |
 | **PDF Evidence Report** | [SSED_ESE_SetB_Ayushi_Mishra_202401100400069_Report.pdf](./SSED_ESE_SetB_Ayushi_Mishra_202401100400069_Report.pdf) |
@@ -82,11 +82,11 @@ The solution preserves the supplied **Angular 18** (*Campus Eats*), **Java 17 / 
 
 | Component | Access Method | URL / Endpoint |
 |---|---|---|
-| **Frontend (Campus Eats)** | NodePort (`30080`) or `kubectl port-forward svc/frontend-service 8080:80 -n food-ordering` | `http://localhost:30080` |
-| **Backend Health & API** | Proxied through Frontend Nginx (`/health`, `/api/menu`, `/api/orders`) | `http://localhost:30080/api/menu` |
-| **Actuator Prometheus** | Proxied or `kubectl port-forward svc/backend-service 8080:8080 -n food-ordering` | `http://localhost:30080/actuator/prometheus` |
-| **Prometheus UI** | `kubectl port-forward svc/prometheus 9090:9090 -n monitoring` | `http://localhost:9090` |
-| **Grafana UI** | `kubectl port-forward svc/grafana 3000:3000 -n monitoring` | `http://localhost:3000` |
+| **Frontend (Campus Eats)** | NodePort (`30080`) or `kubectl port-forward svc/frontend-service 8080:80 -n food-ordering` | [http://localhost:30080](http://localhost:30080) |
+| **Backend Health & API** | Proxied through Frontend Nginx ([/health](http://localhost:30080/health), [/api/menu](http://localhost:30080/api/menu), [/api/orders](http://localhost:30080/api/orders)) | [http://localhost:30080/api/menu](http://localhost:30080/api/menu) |
+| **Actuator Prometheus** | Proxied or `kubectl port-forward svc/backend-service 8080:8080 -n food-ordering` | [http://localhost:30080/actuator/prometheus](http://localhost:30080/actuator/prometheus) |
+| **Prometheus UI** | `kubectl port-forward svc/prometheus 9090:9090 -n monitoring` | [http://localhost:9090](http://localhost:9090) |
+| **Grafana UI** | `kubectl port-forward svc/grafana 3000:3000 -n monitoring` | [http://localhost:3000](http://localhost:3000) |
 
 > **Lab-Only Demo Credentials Disclaimer:** All credentials in `k8s/secret.yaml` (`food` / `demo-food-password-123` / `demo-root-password-123`) and `monitoring/grafana-deployment.yaml` (`admin` / `demo-grafana-pass`) are **non-production lab demo credentials** created solely for local ESE evaluation. Do not reuse them in production environments.
 
